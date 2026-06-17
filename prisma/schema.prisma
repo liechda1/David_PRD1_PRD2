@@ -122,3 +122,30 @@ model Person {
 
   @@map("personen")
 }
+
+// Demo-Entitaet 3: Monitoring-Fall aus importierten Verbrauchszeilen
+model MonitoringCase {
+  id                   String   @id @default(cuid())
+  importId             String
+  sourceFile           String
+  vendor               String
+  period               String
+  importStatus         String
+  status               String   @default("IMPORTIERT")
+  reportId             String
+  originalRowNumber    Int
+  reportingDate        String
+  assetId              String
+  sparePartNumber      String
+  sparePartDescription String   @default("")
+  quantity             Float
+  unitCost             Float
+  totalCost            Float
+  productionLine       String
+  supplierComment      String   @default("")
+  createdAt            DateTime @default(now())
+  updatedAt            DateTime @updatedAt
+
+  @@index([importId])
+  @@map("monitoring_cases")
+}

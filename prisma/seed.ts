@@ -10,6 +10,7 @@ async function main() {
   console.log('Lösche bestehende Daten...')
   await prisma.antrag.deleteMany()
   await prisma.person.deleteMany()
+  await prisma.monitoringCase.deleteMany()
   await prisma.session.deleteMany()
   await prisma.account.deleteMany()
   await prisma.user.deleteMany()
@@ -40,7 +41,7 @@ async function main() {
   })
 
   const applicant = await prisma.user.findUniqueOrThrow({ where: { email: 'applicant@example.com' } })
-  const admin = await prisma.user.findUniqueOrThrow({ where: { email: 'admin@example.com' } })
+  await prisma.user.findUniqueOrThrow({ where: { email: 'admin@example.com' } })
 
   console.log('Erstelle Demo-Anträge...')
   await prisma.antrag.createMany({

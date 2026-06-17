@@ -43,6 +43,7 @@ Die Ordner unter `docs/project/` enthalten teilweise `.gitkeep`-Platzhalter. Die
 | [`starter-kit-usage/LLM_INTEGRATION.md`](starter-kit-usage/LLM_INTEGRATION.md) | KI-Features nutzen mit OpenAI oder Together.ai |
 | [`starter-kit-usage/EMAIL_INTEGRATION.md`](starter-kit-usage/EMAIL_INTEGRATION.md) | E-Mails senden und empfangen mit Resend |
 | [`starter-kit-usage/REST_CLIENT_GUIDE.md`](starter-kit-usage/REST_CLIENT_GUIDE.md) | Externe REST-APIs aufrufen: PLZ-Lookup als Muster-Beispiel |
+| [`rest-interface-prd2-prd3.md`](rest-interface-prd2-prd3.md) | REST-Übergabe von PRD 2 an PRD 3 für Monitoring-Fälle |
 
 ## Optionale Cloud-Variante
 
